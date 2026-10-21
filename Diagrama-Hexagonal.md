@@ -1,21 +1,24 @@
 ```text
- -----------------------------------------------------------------------------
-|                                 HEXÁGONO                                    |
-|                                                                             |
-|   ---------------        -------------------------        ---------------   |
-|  | ADAPTADOR     |      | APLICACIÓN              |      | ADAPTADOR     |  |
-|  | DE ENTRADA    | ---> | (Casos de Uso)          | ---> | DE SALIDA     |  |
-|  |               |      |                         |      |               |  |
-|  |DroneController|      | BuscarDroneServicio     |      |PostgresDrone  |  |
-|  |.java          |      | CrearDroneServicio      |      |Repository     |  |
-|  |(JavaFX UI)    |      | ListarDronesServicio    |      |               |  |
-|  |               |      | ActualizarDroneServicio |      |               |  |
-|  |               |      | EliminarDroneServicio   |      |               |  |
-|   ---------------        -------------------------        ---------------   |
-|                                                                             |
-|                                 DOMINIO                                     |
-|                      Drone · Agricultura · Vigilancia                       |
- -----------------------------------------------------------------------------
+ ---------------------------------------------------------------------------------------------------------
+|                                                HEXÁGONO                                                 |
+|                                                                                                         |
+|   ┌────────────────────────┐         ┌───────────────────────────────┐         ┌────────────────────┐   |
+|   │  ADAPTADOR DE ENTRADA  │         │          APLICACIÓN           │         │ADAPTADORES DE SALID│   |
+|   │                        │         │        (Casos de Uso)         │         │                    │   |
+|   │  DroneController.java  │ ------> │  CrearDroneServicio           │ ------> │PostgresDroneRepo   │   |
+|   │  (JavaFX UI:           │         │  ListarDronesServicio         │         │(PostgreSQL BD)     │   |
+|   │   DroneView.java)      │         │  ActualizarDroneServicio      │         ├────────────────────┤   |
+|   │                        │         │  EliminarDroneServicio        │         │OpenMeteoAdapter    │   |
+|   │                        │         │  ConsultarClimaServicio       │ ------> │(Open-Meteo APIs:   │   |
+|   │                        │         │                               │         │ Geocoding + Clima) │   |
+|   └────────────────────────┘         └───────────────────────────────┘         └────────────────────┘   |
+|                                                      │                                                  |
+|                                                      ▼                                                  |
+|                                                   DOMINIO                                               |
+|               Modelos: Drone · Agricultura · Vigilancia · Weather · FlightEvaluation                    |
+|               Patrón Observer: WeatherObserver · WeatherSubject                                         |
+|               Patrón Chain: WeatherHandler · Temp · Hum · Wind · Press · Vis · Factory                  |
+ ---------------------------------------------------------------------------------------------------------
 
 ```
 
