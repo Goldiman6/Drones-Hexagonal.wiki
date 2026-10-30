@@ -1,14 +1,14 @@
-<img width="1629" height="1072" alt="image" src="https://github.com/user-attachments/assets/596e0ade-c346-4dee-8f3d-c57265bd7f84" />
+Funcionalidad Command
+<img width="775" height="536" alt="image" src="https://github.com/user-attachments/assets/2c3e1a1f-7e1e-4b4e-b081-04db834c81af" />
 
-<img width="1634" height="891" alt="image" src="https://github.com/user-attachments/assets/1794e40a-81eb-4d0b-8bfb-b4a24305ed04" />
+Se asigna un dron
+<img width="778" height="538" alt="image" src="https://github.com/user-attachments/assets/6d654d64-2b13-46aa-b0da-c82f77881f06" />
 
-<img width="1633" height="715" alt="image" src="https://github.com/user-attachments/assets/a2b867a6-be24-4498-ae52-19d0462483af" />
+seleccionamos el orden de la secuencia 
+<img width="778" height="535" alt="image" src="https://github.com/user-attachments/assets/34658620-56c4-491f-9e22-a2f0b6b2c0c7" />
 
-<img width="1640" height="848" alt="image" src="https://github.com/user-attachments/assets/3cc0e1f8-c300-448b-90d1-a19c36650067" />
+Al ejecutar tenemos
+<img width="418" height="373" alt="image" src="https://github.com/user-attachments/assets/85a67942-506b-47e8-b107-284cfc2020d8" />
 
-<img width="1621" height="745" alt="image" src="https://github.com/user-attachments/assets/dbe8a0dd-217f-44b4-b5a8-ddcef93a0903" />
-
-<img width="1609" height="886" alt="image" src="https://github.com/user-attachments/assets/35961c3e-ba0c-4f82-990c-b1c3b3211140" />
-
-<img width="1648" height="715" alt="image" src="https://github.com/user-attachments/assets/1e93969f-0fc5-4077-8769-5cbb8ca804be" />
-
+ejemplo extra de ejecucion con otro dron 
+<img width="417" height="314" alt="image" src="https://github.com/user-attachments/assets/fa2b7343-7ede-4c8c-85a1-c2d7db5e9466" />
