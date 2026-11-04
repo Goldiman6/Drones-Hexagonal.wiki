@@ -36,7 +36,7 @@
 ║  │ • state (Patrón State):                                                                                 │  ║
 ║  │     - DroneWrapper (Contexto en memoria: envuelve a Drone y mantiene estadoActual)                      │  ║
 ║  │     - <<interface>> DroneState                                                                          │  ║
-║  │     - OffState (APAGADO), ReadyState (EN_ESPERA), FlyingState (VOLANDO), LandingState (ATERRIZANDO)      │  ║
+║  │     - OffState (APAGADO), ReadyState (EN_ESPERA), FlyingState (VOLANDO), LandingState (ATERRIZANDO)     │  ║
 ║  │                                                                                                         │  ║
 ║  │ • weather & observer:                                                                                   │  ║
 ║  │     - Weather, WeatherObserver, WeatherSubject                                                          │  ║
