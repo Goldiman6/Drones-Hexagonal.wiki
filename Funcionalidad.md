@@ -1,16 +1,15 @@
-Funcionalidad Command
-<img width="775" height="536" alt="image" src="https://github.com/user-attachments/assets/2c3e1a1f-7e1e-4b4e-b081-04db834c81af" />
+Importacion y notificacion de componentes
+<img width="581" height="206" alt="image" src="https://github.com/user-attachments/assets/060e0d66-37fb-4cbd-9996-cf0e836ac013" />
 
-Se asigna un dron
-<img width="778" height="538" alt="image" src="https://github.com/user-attachments/assets/6d654d64-2b13-46aa-b0da-c82f77881f06" />
+implementacion de mediator y getters
+<img width="584" height="335" alt="image" src="https://github.com/user-attachments/assets/33d4402d-bfcd-4499-be5d-29c0cd235e09" />
+<img width="341" height="248" alt="image" src="https://github.com/user-attachments/assets/e81169cd-91af-4a33-b07e-234cd75ac6b7" />
 
-seleccionamos el orden de la secuencia 
-<img width="778" height="535" alt="image" src="https://github.com/user-attachments/assets/34658620-56c4-491f-9e22-a2f0b6b2c0c7" />
+Funcionalidad 
+<img width="844" height="500" alt="image" src="https://github.com/user-attachments/assets/5d31b707-0399-4bbc-bc5b-3c018d2c6080" />
 
-Al ejecutar tenemos
+<img width="504" height="511" alt="image" src="https://github.com/user-attachments/assets/6efd8214-1420-4825-af45-223e96dda4c6" />
 
-<img width="418" height="373" alt="image" src="https://github.com/user-attachments/assets/85a67942-506b-47e8-b107-284cfc2020d8" />
 
-ejemplo extra de ejecucion con otro dron 
 
-<img width="417" height="314" alt="image" src="https://github.com/user-attachments/assets/fa2b7343-7ede-4c8c-85a1-c2d7db5e9466" />
+
