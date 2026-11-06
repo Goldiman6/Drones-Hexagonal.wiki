@@ -3,7 +3,7 @@ Importacion y notificacion de componentes
 
 implementacion de mediator y getters
 <img width="584" height="335" alt="image" src="https://github.com/user-attachments/assets/33d4402d-bfcd-4499-be5d-29c0cd235e09" />
-<img width="341" height="248" alt="image" src="https://github.com/user-attachments/assets/e81169cd-91af-4a33-b07e-234cd75ac6b7" />
+<img width="541" height="348" alt="image" src="https://github.com/user-attachments/assets/e81169cd-91af-4a33-b07e-234cd75ac6b7" />
 
 
 
