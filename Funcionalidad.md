@@ -5,6 +5,8 @@ implementacion de mediator y getters
 <img width="584" height="335" alt="image" src="https://github.com/user-attachments/assets/33d4402d-bfcd-4499-be5d-29c0cd235e09" />
 <img width="341" height="248" alt="image" src="https://github.com/user-attachments/assets/e81169cd-91af-4a33-b07e-234cd75ac6b7" />
 
+
+
 Funcionalidad 
 <img width="844" height="500" alt="image" src="https://github.com/user-attachments/assets/5d31b707-0399-4bbc-bc5b-3c018d2c6080" />
 
