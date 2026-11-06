@@ -1,29 +1,39 @@
 ```text
- ╔═══════════════════════════════════════════════════════════════════════════════════════════════════════════════╗
+╔═══════════════════════════════════════════════════════════════════════════════════════════════════════════════╗
 ║                                          ARQUITECTURA HEXAGONAL                                               ║
 ║                                                                                                               ║
 ║  ┌──────────────────────────────────┐   ┌───────────────────────────────────┐   ┌──────────────────────────┐  ║
-║  │      ADAPTADORES DE ENTRADA      │   │        CAPA DE APLICACIÓN          │   │  ADAPTADORES DE SALIDA   │ ║
-║  │                                  │   │                                    │   │                          │ ║
-║  │  • DroneView (JavaFX)            │──>│  [Puertos de Entrada]              │──>│  • PostgresDroneRepo     │ ║
-║  │  • DroneController               │   │  • Crear/Listar/Actualizar/        │   │    (PostgreSQL / JDBC)   │ ║
-║  │    (Cache Map<ID, DroneWrapper>) │   │    EliminarDroneUseCase            │   │                          │ ║
-║  │                                  │   │  • ConsultarClimaUseCase           │   │  • OpenMeteoAdapter      │ ║
-║  │                                  │   │  • CalcularConsumoUseCase          │   │    (HTTP REST Client)    │ ║
-║  │                                  │   │  • ManageDroneStateUseCase         │   │                          │ ║
-║  │                                  │   │                                    │   │  • DatabaseConnection    │ ║
-║  │                                  │   │  [Servicios / Casos de Uso]        │   │    (Pool Singleton)      │ ║
-║  │                                  │   │  • Crear/Listar/Act/ElimServicio   │   │                          │ ║
-║  │                                  │   │  • ConsultarClimaServicio          │   └──────────────────────────┘ ║
-║  │                                  │   │  • DroneStateService (Patrón State)│               │                ║
-║  │                                  │   │                                    │                │               ║
-║  │                                  │   │  [Servicios Patrón Command]        │                ▼               ║
-║  │                                  │   │  • ProgramadorTareas (Invoker)     │   ┌──────────────────────────┐ ║
-║  │                                  │   │  • DroneOperacionService (Receiver/│   │   [Puertos de Salida]    │ ║
-║  │                                  │   │    Wrapper de Tareas Técnicas)     │   │   • DroneRepository      │ ║
-║  │                                  │   │                                    │   │   • WeatherApiClientPort │ ║
-║  │                                  │   │  [Observadores Concretos]          │   └──────────────────────────┘ ║
-║  │                                  │   │  • DroneWeatherObserver (Observer) │                                ║
+║  │      ADAPTADORES DE ENTRADA      │   │        CAPA DE APLICACIÓN         │   │  ADAPTADORES DE SALIDA   │  ║
+║  │                                  │   │                                   │   │                          │  ║
+║  │  • DroneView (JavaFX)            │──>│  [Puertos de Entrada]             │──>│  • PostgresDroneRepo     │  ║
+║  │    - Panel CRUD, Observer, Clima │   │  • Crear/Listar/Actualizar/       │   │    (PostgreSQL / JDBC)   │  ║
+║  │    - Estrategias de Batería      │   │    EliminarDroneUseCase           │   │                          │  ║
+║  │    - Secuencia Command de Misión │   │  • ConsultarClimaUseCase          │   │  • OpenMeteoAdapter      │  ║
+║  │    - Control de Estados (State)  │   │  • CalcularConsumoUseCase         │   │    (HTTP REST Client)    │  ║
+║  │    - Coordinación Vigilancia     │   │  • ManageDroneStateUseCase        │   │                          │  ║
+║  │      (Mediator Pop-up)           │   │  • ExecuteMissionUseCase          │   │  • DatabaseConnection    │  ║
+║  │                                  │   │                                   │   │    (Pool Singleton)      │  ║
+║  │  • DroneController               │   │  [Servicios / Casos de Uso]       │   └──────────────────────────┘  ║
+║  │    (Cache Map<ID, DroneWrapper>) │   │  • Crear/Listar/Act/ElimServicio  │                 │               ║
+║  │                                  │   │  • ConsultarClimaServicio         │                 │               ║
+║  │                                  │   │  • DroneStateService (State)      │                 ▼               ║
+║  │                                  │   │  • MissionService (Mediator)      │   ┌──────────────────────────┐  ║
+║  │                                  │   │                                   │   │   [Puertos de Salida]    │  ║
+║  │                                  │   │  [Módulo Patrón Mediator]         │   │   • DroneRepository      │  ║
+║  │                                  │   │  • DroneMediator (Interface)      │   │   • WeatherApiClientPort │  ║
+║  │                                  │   │  • MissionCoordinator (Mediador)  │   └──────────────────────────┘  ║
+║  │                                  │   │  • Components (Colleagues):       │                                 ║
+║  │                                  │   │    - BatterySystem                │                                 ║
+║  │                                  │   │    - CommunicationSystem          │                                 ║
+║  │                                  │   │    - NavigationSystem (3 Sectores)│                                 ║
+║  │                                  │   │    - SensorSystem                 │                                 ║
+║  │                                  │   │                                   │                                 ║
+║  │                                  │   │  [Servicios Patrón Command]       │                                 ║
+║  │                                  │   │  • ProgramadorTareas (Invoker)    │                                 ║
+║  │                                  │   │  • DroneOperacionService(Receiver)│                                 ║
+║  │                                  │   │                                   │                                 ║
+║  │                                  │   │  [Observadores Concretos]         │                                 ║
+║  │                                  │   │  • DroneWeatherObserver (Observer)│                                 ║
 ║  └──────────────────────────────────┘   └───────────────────────────────────┘                                 ║
 ║                                                           │                                                   ║
 ║                                                           ▼                                                   ║
